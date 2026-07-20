@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillSwap Chat</title>
+
+    <link rel="stylesheet" href="css/chat.css">
+</head>
+
+<body>
+
+    <div class="chat-container">
+
+        <div class="chat-header">
+            <button id="backButton">← Back</button>
+            <h2 id="chatUserName">Loading...</h2>
+        </div>
+
+        <div id="chatMessages" class="chat-messages">
+            <!-- Messages will appear here -->
+        </div>
+
+        <div class="chat-input-area">
+
+            <input
+                type="text"
+                id="messageInput"
+                placeholder="Type your message..."
+            >
+
+            <button id="sendButton">
+                Send
+            </button>
+
+        </div>
+
+    </div>
+<script src="http://localhost:5000/socket.io/socket.io.js"></script>
+<script src="js/chat.js"></script>
+
+</body>
+
+</html>

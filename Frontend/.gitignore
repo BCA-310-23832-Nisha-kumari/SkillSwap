@@ -1,0 +1,15 @@
+# Node.js
+node_modules/
+
+# Environment Variables
+.env
+
+# Logs
+*.log
+
+# OS Files
+Thumbs.db
+.DS_Store
+
+# VS Code
+.vscode/

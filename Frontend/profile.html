@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Profile</title>
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/profile.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2 id="profileTitle">My Profile</h2>
+
+        <div class="profile-card">
+
+            <p><strong>Full Name:</strong> <span id="fullName"></span></p>
+
+            <p><strong>Email:</strong> <span id="email"></span></p>
+
+            <p><strong>College:</strong> <span id="college"></span></p>
+
+            <p><strong>Branch:</strong> <span id="branch"></span></p>
+
+            <p><strong>Semester:</strong> <span id="semester"></span></p>
+
+            <hr>
+
+            <h3>Student Rating</h3>
+
+            <p>
+                ⭐ <strong>Average Rating:</strong>
+                <span id="averageRating">0</span>
+            </p>
+
+            <p>
+                📝 <strong>Total Reviews:</strong>
+                <span id="totalReviews">0</span>
+            </p>
+
+            <hr>
+
+            <!-- Rate Student Section -->
+            <div id="ratingSection" style="display:none;">
+
+                <h3>Rate This Student</h3>
+
+                <label><strong>Rating</strong></label>
+
+                <select id="rating">
+                    <option value="5">⭐⭐⭐⭐⭐ (5)</option>
+                    <option value="4">⭐⭐⭐⭐ (4)</option>
+                    <option value="3">⭐⭐⭐ (3)</option>
+                    <option value="2">⭐⭐ (2)</option>
+                    <option value="1">⭐ (1)</option>
+                </select>
+
+                <br><br>
+
+                <label><strong>Feedback</strong></label>
+
+                <textarea
+                    id="feedback"
+                    rows="4"
+                    placeholder="Write your feedback..."
+                    style="width:100%;"></textarea>
+
+                <br><br>
+
+                <button id="submitRatingBtn">
+                    Submit Rating
+                </button>
+
+                <p id="ratingMessage" style="margin-top:10px;font-weight:bold;"></p>
+
+                <hr>
+
+            </div>
+
+            <h3>Student Reviews</h3>
+
+            <div id="reviewsContainer">
+                <p>No reviews yet.</p>
+            </div>
+
+            <br>
+
+            <!-- PDF Download Button -->
+            <button id="downloadPdfBtn">
+                📄 Download My Report
+            </button>
+
+            <br><br>
+
+            <button onclick="window.location.href='dashboard.html'">
+                Back to Dashboard
+            </button>
+
+            <button id="editProfileBtn">Edit Profile</button>
+
+        </div>
+
+    </div>
+
+    <!-- jsPDF Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+    <script src="js/theme.js"></script>
+    <script src="js/profile.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | SkillSwap</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+
+    <div class="nav-brand">
+        <a href="#" class="logo">SkillSwap</a>
+    </div>
+
+    <div class="nav-actions">
+
+        <select id="themeSelector" class="theme-selector">
+            <option value="blue">🔵 Blue</option>
+            <option value="green">🟢 Green</option>
+            <option value="purple">🟣 Purple</option>
+            <option value="dark">⚫ Dark</option>
+        </select>
+        <div class="notification-container">
+         <button id="notificationBtn" class="notification-btn">
+        🔔
+        <span id="notificationCount"
+              class="notification-count"
+              style="display: none;">
+        </span>
+        </button>
+        <div id="notificationDropdown" class="notification-dropdown">
+        <div class="notification-header">
+            <strong>Notifications</strong>
+        </div>
+        <div id="notificationList">
+           <p class="no-notification">
+                No notifications yet.
+            </p>
+        </div>
+        </div>
+        </div>
+
+        <a href="profile.html">
+            <button class="btn btn-outline">
+                👤 My Profile
+            </button>
+        </a>
+
+        <button id="logoutBtn" class="btn btn-danger">
+            Logout
+        </button>
+
+    </div>
+
+</nav>
+
+<main class="dashboard-container">
+
+    <section class="welcome-card">
+
+        <div class="card-content">
+
+            <h1>
+                Welcome back,
+                <span id="userName">Scholar</span>!
+            </h1>
+
+            <p class="user-email">
+                <span class="label">Email:</span>
+                <span id="userEmail">Loading...</span>
+            </p>
+
+            <p class="welcome-subtext">
+                Ready to learn or teach something new today?
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Statistics -->
+
+    <div class="stats-grid">
+
+        <div class="stat-card">
+            <h3>📚 Total Skills</h3>
+            <p id="totalSkills">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>🤝 Connections</h3>
+            <p id="totalConnections">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>📩 Pending Requests</h3>
+            <p id="pendingRequests">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>⭐ Ratings</h3>
+            <p id="totalRatings">4.5</p>
+        </div>
+
+    </div>
+
+    <!-- Dashboard Cards -->
+
+  <div class="dashboard-grid">
+
+    <!-- Add Skill -->
+    <div class="dashboard-card">
+
+        <h3>➕ Add Skill</h3>
+
+        <p>Add a new skill that you can teach.</p>
+
+        <a href="addSkill.html">
+            <button class="btn-primary">
+                Add Skill
+            </button>
+        </a>
+
+    </div>
+
+    <!-- Find Skills -->
+    <div class="dashboard-card">
+
+        <h3>🔍 Find Skills</h3>
+
+        <p>Browse skills offered by students.</p>
+
+        <a href="search.html">
+            <button class="btn-primary">
+                Search Students
+            </button>
+        </a>
+
+    </div>
+
+    <!-- Profile -->
+    <div class="dashboard-card">
+
+        <h3>👤 My Profile</h3>
+
+        <p>View your personal details and account information.</p>
+
+        <a href="profile.html">
+            <button class="btn-primary">
+                Open Profile
+            </button>
+        </a>
+
+    </div>
+
+    <!-- Requests -->
+    <div class="dashboard-card">
+
+        <h3>📩 Swap Requests</h3>
+
+        <p>
+            View incoming and outgoing swap requests.
+        </p>
+
+        <a href="requests.html">
+            <button class="btn-primary">
+                Open
+            </button>
+        </a>
+
+    </div>
+
+    <!-- Connections -->
+    <div class="dashboard-card">
+
+        <h3>🤝 My Connections</h3>
+
+        <p>
+            View students you've successfully connected with.
+        </p>
+
+        <a href="connections.html">
+            <button class="btn-primary">
+                Open
+            </button>
+        </a>
+
+    </div>
+
+    <!-- Learning Resources -->
+     <div class="dashboard-card">
+     <h3>📚 Learning Resources</h3>
+     <p>
+        Learn HTML, JavaScript, Python, DBMS and prepare for interviews using curated resources.
+     </p>
+     <a href="resources.html">
+        <button class="btn-primary">
+            Open
+        </button>
+    </a>
+
+</div>
+
+</div>
+</main>
+
+<!-- My Skills Section -->
+<div class="skills-section">
+
+    <h2>📚 My Skills</h2>
+
+    <div id="skillsContainer" class="skills-container">
+        <!-- Loaded dynamically -->
+    </div>
+
+</div>
+
+<script src="js/theme.js"></script>
+<script src="js/dashboard.js"></script>
+<script src="http://localhost:5000/socket.io/socket.io.js"></script>
+<script src="js/notification.js"></script>
+
+<script>
+
+const selector = document.getElementById("themeSelector");
+
+selector.value = localStorage.getItem("theme") || "blue";
+
+selector.addEventListener("change", function () {
+ applyTheme(this.value);
+});
+
+</script>
+</body>
+</html>

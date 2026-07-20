@@ -1,0 +1,143 @@
+body {
+    background-color: var(--background-color);
+    color: var(--text-main);
+    font-family: 'Inter', sans-serif;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.requests-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.page-title {
+    text-align: center;
+    margin-bottom: 35px;
+    font-size: 34px;
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+.request-section {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 35px;
+    box-shadow: 0 4px 12px var(--shadow-color);
+    transition: all 0.3s ease;
+}
+
+.request-section h2 {
+    margin-bottom: 20px;
+    color: var(--text-main);
+}
+
+.request-card {
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 18px;
+    margin-bottom: 18px;
+    background: var(--card-bg);
+    transition: all 0.3s ease;
+}
+
+.request-card:hover {
+    box-shadow: 0 5px 15px var(--shadow-color);
+}
+
+.request-card h4 {
+    margin-bottom: 8px;
+    color: var(--text-main);
+}
+
+.request-card p {
+    margin: 5px 0;
+    color: var(--text-muted);
+}
+
+.request-actions {
+    margin-top: 18px;
+}
+
+.request-actions button {
+    margin-right: 10px;
+}
+
+/* Status Badges */
+
+.status-badge {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 20px;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.pending {
+    background: #ffc107;
+    color: #222;
+}
+
+.accepted {
+    background: #198754;
+}
+
+.rejected {
+    background: #dc3545;
+}
+
+/* Buttons */
+
+.accept-btn {
+    background: #198754;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.accept-btn:hover {
+    background: #157347;
+}
+
+.reject-btn {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.reject-btn:hover {
+    background: #bb2d3b;
+}
+
+.empty-message {
+    text-align: center;
+    color: var(--text-muted);
+    padding: 30px;
+    font-style: italic;
+}
+
+@media (max-width:768px) {
+
+    .requests-container {
+        padding: 15px;
+    }
+
+    .page-title {
+        font-size: 28px;
+    }
+
+    .request-actions button {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}

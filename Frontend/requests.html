@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swap Requests | SkillSwap</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/requests.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav class="navbar">
+
+        <div class="nav-brand">
+            <a href="dashboard.html" class="logo">SkillSwap</a>
+        </div>
+
+        <div class="nav-actions">
+
+            <a href="dashboard.html" style="text-decoration:none;">
+                <button class="btn"
+                    style="margin-right:10px;
+                    background:transparent;
+                    border:1px solid white;
+                    color:white;
+                    padding:6px 12px;
+                    border-radius:4px;">
+                    Dashboard
+                </button>
+            </a>
+
+            <button id="logoutBtn" class="btn btn-logout">
+                Logout
+            </button>
+
+        </div>
+
+    </nav>
+
+    <div class="requests-container">
+
+        <h1 class="page-title">
+            Swap Requests
+        </h1>
+
+        <div class="request-section">
+
+            <h2>
+                📥 Incoming Requests
+            </h2>
+
+            <div id="incomingRequests">
+
+                <p class="empty-message">
+                    Loading incoming requests...
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="request-section">
+
+            <h2>
+                📤 Outgoing Requests
+            </h2>
+
+            <div id="outgoingRequests">
+
+                <p class="empty-message">
+                    Loading outgoing requests...
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+     <script src="js/theme.js"></script>
+    <script src="js/requests.js"></script>
+    <script src="http://localhost:5000/socket.io/socket.io.js"></script>
+    <script src="js/notification.js"></script>
+
+</body>
+
+</html>

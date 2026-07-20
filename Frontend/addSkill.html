@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Skill | SkillSwap</title>
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/addSkill.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="skill-card">
+            <h2>Add New Skill</h2>
+            
+            <form id="skillForm">
+                <input
+                    type="text"
+                    id="skillName"
+                    placeholder="Enter Skill Name (e.g. Python, Java)"
+                    required
+                >
+
+                <select id="skillLevel">
+                    <option value="Beginner">Beginner</option>
+                    <option value="Intermediate">Intermediate</option>
+                    <option value="Advanced">Advanced</option>
+                </select>
+
+                <button type="submit">Add Skill</button>
+            </form>
+
+            <p id="message"></p>
+        </div>
+    </div>
+      <script src="js/theme.js"></script>
+    <script src="js/addSkill.js"></script>
+</body>
+</html>

@@ -1,0 +1,167 @@
+:root{
+
+    --primary-color:#2563eb;
+    --primary-hover:#1d4ed8;
+
+    --secondary-color:#dbeafe;
+
+    --background-color:#f8fafc;
+
+    --card-bg:#ffffff;
+
+    --text-main:#0f172a;
+
+    --text-muted:#64748b;
+
+    --border-color:#e2e8f0;
+
+    --shadow-color:rgba(0,0,0,0.08);
+
+    --transition:0.25s;
+}
+
+
+body{
+
+    background:var(--background-color);
+    color:var(--text-main);
+
+    transition:
+    background var(--transition),
+    color var(--transition);
+
+}
+
+
+.dashboard-card,
+.welcome-card,
+.skills-section,
+.skill-item{
+
+    background:var(--card-bg);
+
+    color:var(--text-main);
+
+    border:1px solid var(--border-color);
+
+    transition:all .25s ease;
+
+}
+
+
+h1,h2,h3,h4,h5,h6{
+
+    color:var(--text-main);
+
+}
+
+p,
+span{
+
+    color:var(--text-muted);
+
+}
+
+
+button,
+.btn-primary{
+
+    background:var(--primary-color);
+
+    color:white;
+
+    transition:0.25s;
+
+}
+
+button:hover,
+.btn-primary:hover{
+
+    background:var(--primary-hover);
+
+}
+
+.navbar{
+
+    background:var(--primary-color);
+
+}
+
+
+input,
+textarea,
+select{
+    background:var(--card-bg);
+
+    color:var(--text-main);
+
+    border:1px solid var(--border-color);
+}
+
+a{
+    color:inherit;
+}
+/* =========================
+   GLOBAL BUTTON POLISH
+========================= */
+
+button {
+    transition: all 0.2s ease;
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+/* Uniform link buttons */
+a button {
+    text-decoration: none;
+}
+
+/* =========================
+   EMPTY STATE STYLE
+========================= */
+
+.empty-state {
+    text-align: center;
+    color: var(--text-muted);
+    font-style: italic;
+    padding: 20px;
+}
+
+/* =========================
+   NAVBAR RESPONSIVE FIX
+========================= */
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        height: auto;
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .nav-actions {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+}
+
+/* =========================
+   MICRO UX ENHANCEMENTS
+========================= */
+
+/* Card hover smoothness */
+.dashboard-card,
+.skill-item,
+.welcome-card {
+    transition: all 0.25s ease;
+}
+
+/* Better focus (keyboard users + polish) */
+button:focus {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 2px;
+}

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Learning Resources | SkillSwap</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/resources.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+    <div class="nav-brand">
+
+        <a href="dashboard.html" class="logo">
+            SkillSwap
+        </a>
+
+    </div>
+
+    <div class="nav-actions">
+
+        <select id="themeSelector" class="theme-selector">
+            <option value="blue">🔵 Blue</option>
+            <option value="green">🟢 Green</option>
+            <option value="purple">🟣 Purple</option>
+            <option value="dark">⚫ Dark</option>
+        </select>
+
+        <a href="dashboard.html">
+            <button class="btn btn-outline">
+                🏠 Dashboard
+            </button>
+        </a>
+
+        <a href="profile.html">
+            <button class="btn btn-outline">
+                👤 My Profile
+            </button>
+        </a>
+
+        <button id="logoutBtn" class="btn btn-danger">
+            Logout
+        </button>
+
+    </div>
+
+</nav>
+
+<!-- MAIN -->
+
+<main class="resources-container">
+
+    <div class="page-header">
+
+        <h1>
+            📚 Learning Resources
+        </h1>
+
+        <p>
+            Learn faster using carefully selected learning resources.
+        </p>
+
+    </div>
+
+    <div class="search-box">
+    <input 
+        type="text" 
+        id="searchInput"
+        placeholder="Search any skill..."
+    >
+    <button id="clearSearch">
+        <i class="fas fa-times"></i>
+    </button>
+    </div>
+ <p id="searchResultInfo"></p>
+
+    <div class="search-info">
+
+    <h3>🔍 Search any skill</h3>
+
+    <p>
+
+        Examples:
+        Java,
+        React,
+        Node.js,
+        Python,
+        Photoshop,
+        Excel,
+        Power BI,
+        AI,
+        Figma,
+        Git,
+        Docker,
+        SQL...
+
+    </p>
+
+    </div>
+
+    <!-- Resources -->
+     <div id="resourceContent">
+
+    <div class="welcome-message">
+
+        <i class="fas fa-search"></i>
+
+        <h2>Search for a Skill</h2>
+
+        <p>
+
+            Type any skill in the search box above to discover
+            learning resources, documentation, notes and practice websites.
+
+        </p>
+
+    </div>
+
+</div>
+
+</main>
+
+<script src="js/theme.js"></script>
+<script src="js/resources.js"></script>
+</body>
+</html>
